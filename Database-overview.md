@@ -1,1 +1,1 @@
-![The basic database schema](http://upload.maffelu.net/ztestextractor/Database2.jpg)
+![The basic database schema](http://upload.maffelu.net/ztestextractor/Database3.jpg)
